@@ -33,7 +33,7 @@ dev = [
   "httpx==0.28.1",
   "mypy==1.15.0",
   "pip-audit==2.7.3",
-  "pytest==8.3.5",
+  "pytest==9.0.3",
   "pytest-cov==6.0.0",
   "PyYAML==6.0.2",
   "ruff==0.9.10",
