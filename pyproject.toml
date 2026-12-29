@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools==75.8.0"]
+requires = ["setuptools==84.1.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -37,7 +37,7 @@ dev = [
   "pytest-cov==6.0.0",
   "PyYAML==6.0.2",
   "ruff==0.9.10",
-  "setuptools==75.8.0",
+  "setuptools==84.1.0",
 ]
 
 [tool.setuptools]
